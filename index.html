@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11263b">
+  <title>The Closure Request</title>
+  <link rel="icon" href="assets/alder.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="case.js"></script>
+  <script defer src="state.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#workspace">Skip to activity</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="identity">
+        <img src="assets/alder.svg" alt="" width="33" height="33">
+        <div><strong>Alder Manufacturing</strong><span>Internal Audit</span></div>
+      </div>
+      <button type="button" id="restart" class="masthead-button" hidden>Start over</button>
+    </div>
+  </header>
+  <main id="workspace" tabindex="-1" class="page"></main>
+  <p id="announcement" class="screen-reader" role="status" aria-live="polite"></p>
+  <dialog id="opening-details" aria-labelledby="opening-details-title">
+    <h2 id="opening-details-title" tabindex="-1" autofocus>Opening details</h2>
+    <div class="opening-copy"></div>
+    <form method="dialog" class="dialog-actions">
+      <button class="button primary" type="submit">Close</button>
+    </form>
+  </dialog>
+  <dialog id="confirm" aria-labelledby="confirm-title" aria-describedby="confirm-description">
+    <h2 id="confirm-title"></h2>
+    <p id="confirm-description"></p>
+    <ul id="confirm-records" hidden></ul>
+    <div class="dialog-actions">
+      <button id="cancel" class="button secondary" type="button">Cancel</button>
+      <button id="accept" class="button primary" type="button">Continue</button>
+    </div>
+  </dialog>
+</body>
+</html>
